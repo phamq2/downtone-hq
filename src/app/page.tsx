@@ -99,7 +99,7 @@ export default function Home() {
             </div>
             <div className="col">
               <p className="lead reveal">Downtone is a sound-led hospitality space in Chinatown / Lower East Side that combines coffee, cocktails, food, and intentional listening into a single day-to-night experience.</p>
-              <p className="reveal">It is one room and one offering, not a café that hands over to a bar. The day begins with coffee and neighborhood routine and deepens into a seated cocktail and listening environment where music plays a more intentional role in shaping atmosphere. Food runs through all of it, with enough on the menu to sit down to a proper meal.</p>
+              <p className="reveal">It is one room and one offering, not a café that hands over to a bar. The day begins with coffee and neighborhood routine and deepens into a seated cocktail and listening environment where music plays a more intentional role in shaping atmosphere.</p>
               <p className="reveal">Downtone sits somewhere between a specialty café, cocktail bar, and listening room, but it is not trying to perfectly fit any one category. At its core, it is built around the belief that sound meaningfully shapes how people feel, gather, and connect. Rather than treating music as decoration, Downtone treats sound as a vital component of hospitality.</p>
             </div>
 
@@ -109,7 +109,7 @@ export default function Home() {
                 <ul>
                   <li><b>Sound-led</b><span>Music shapes atmosphere &amp; tone</span></li>
                   <li><b>Hospitality-first</b><span>Warmth comes before scene</span></li>
-                  <li><b>Beverage-led</b><span>Drinks lead; the kitchen makes it a meal</span></li>
+                  <li><b>Beverage-led</b><span>Coffee &amp; cocktails drive the engine</span></li>
                   <li><b>Listening-forward</b><span>Intentional but relaxed</span></li>
                   <li><b>Community-oriented</b><span>Built for repeat behavior</span></li>
                   <li><b>Operationally disciplined</b><span>Simplicity over sprawl</span></li>
@@ -297,7 +297,7 @@ export default function Home() {
               <div className="guard">
                 <div className="tn">Ambition <em>↔</em> Execution</div>
                 <div className="rp">
-                  <p className="risk"><span className="k">Risk</span>Too many ideas arrive too early (more programming, more formats, more complexity).</p>
+                  <p className="risk"><span className="k">Risk</span>Too many ideas arrive too early (more programming, more complexity).</p>
                   <p><span className="k">Position</span>Growth must follow operational strength. Do fewer things exceptionally well.</p>
                 </div>
               </div>
@@ -332,9 +332,9 @@ export default function Home() {
             <div className="engine reveal">
               <h3>The Food Program</h3>
               <ul>
-                <li><span className="et">A Proper Meal</span><p>Food is part of the offering in its own right, not an accompaniment. At any point in the day there is enough on the menu to sit down to a proper meal. Downtone remains beverage-led and is not a restaurant.</p></li>
+                <li><span className="et">Why Food</span><p>Food is what lets someone stay. It carries a guest from the afternoon into the evening without leaving to eat elsewhere, and it is the most direct way the room hosts.</p></li>
                 <li><span className="et">The Kitchen Guardrail</span><p>Governed by a strict "No Open Flame" guardrail—utilizing a zero-hood, small-footprint assembly layout. There are no gas lines or multi-cook lines.</p></li>
-                <li><span className="et">Culinary Topology</span><p>A high-quality menu built inside that constraint: operationally disciplined, substantial enough to eat as a meal, and designed for zero execution lag.</p></li>
+                <li><span className="et">Culinary Topology</span><p>Small plates, hand-helds, and a few more substantial options, all built inside that constraint and designed for zero execution lag.</p></li>
               </ul>
             </div>
 
@@ -390,7 +390,7 @@ export default function Home() {
             <div className="col">
               <h3 className="subhead reveal">Business Logic</h3>
               <p className="reveal">Downtone is designed around repeat behavior and high-quality dwell time. The financial model benefits from continuous activity across the dayparts: morning coffee, afternoon social use, evening cocktails, and late-night cultural experiences. We plan it as one day-to-night business with balanced revenue across those dayparts, not as a café and a bar with separate targets.</p>
-              <p className="reveal">Rather than relying on nightlife volatility or high-volume turnover, the business relies on longer stays, neighborhood familiarity, beverage-led economics, a food program that can carry a meal, and repeat visitation. The cellar expands our opportunities without fundamentally altering the operating model.</p>
+              <p className="reveal">Rather than relying on nightlife volatility or high-volume turnover, the business relies on longer stays, neighborhood familiarity, beverage-led economics, and repeat visitation. The cellar expands our opportunities without fundamentally altering the operating model.</p>
               <p className="reveal"><strong>The ambition is not maximum throughput; it is a durable hospitality institution built through consistency.</strong></p>
             </div>
           </div>
