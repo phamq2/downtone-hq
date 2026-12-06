@@ -99,7 +99,7 @@ export default function Home() {
             </div>
             <div className="col">
               <p className="lead reveal">Downtone is a sound-led hospitality space in Chinatown / Lower East Side that combines coffee, cocktails, food, and intentional listening into a single day-to-night experience.</p>
-              <p className="reveal">By day, it operates as a specialty café and neighborhood gathering space. By night, it shifts into a seated cocktail and listening environment where music plays a more intentional role in shaping atmosphere.</p>
+              <p className="reveal">It is one room and one offering, not a café that hands over to a bar. The day begins with coffee and neighborhood routine and deepens into a seated cocktail and listening environment where music plays a more intentional role in shaping atmosphere. Food runs through all of it, with enough on the menu to sit down to a proper meal.</p>
               <p className="reveal">Downtone sits somewhere between a specialty café, cocktail bar, and listening room, but it is not trying to perfectly fit any one category. At its core, it is built around the belief that sound meaningfully shapes how people feel, gather, and connect. Rather than treating music as decoration, Downtone treats sound as a vital component of hospitality.</p>
             </div>
 
@@ -109,7 +109,7 @@ export default function Home() {
                 <ul>
                   <li><b>Sound-led</b><span>Music shapes atmosphere &amp; tone</span></li>
                   <li><b>Hospitality-first</b><span>Warmth comes before scene</span></li>
-                  <li><b>Beverage-led</b><span>Coffee &amp; cocktails drive the engine</span></li>
+                  <li><b>Beverage-led</b><span>Drinks lead; the kitchen makes it a meal</span></li>
                   <li><b>Listening-forward</b><span>Intentional but relaxed</span></li>
                   <li><b>Community-oriented</b><span>Built for repeat behavior</span></li>
                   <li><b>Operationally disciplined</b><span>Simplicity over sprawl</span></li>
@@ -277,7 +277,7 @@ export default function Home() {
                 <div className="tn">Programming <em>↔</em> Everyday Gravity</div>
                 <div className="rp">
                   <p className="risk"><span className="k">Risk</span>Programming becomes the product, and the room loses energy when nothing special is booked.</p>
-                  <p><span className="k">Position</span>Programming should deepen the room, not carry it. The room itself must work.</p>
+                  <p><span className="k">Position</span>Programming should deepen the room, not carry it. All of it lives in the cellar; for now the ground floor hosts none and must work on its own.</p>
                 </div>
               </div>
               <div className="guard">
@@ -297,7 +297,7 @@ export default function Home() {
               <div className="guard">
                 <div className="tn">Ambition <em>↔</em> Execution</div>
                 <div className="rp">
-                  <p className="risk"><span className="k">Risk</span>Too many ideas arrive too early (more food, more programming, more complexity).</p>
+                  <p className="risk"><span className="k">Risk</span>Too many ideas arrive too early (more programming, more formats, more complexity).</p>
                   <p><span className="k">Position</span>Growth must follow operational strength. Do fewer things exceptionally well.</p>
                 </div>
               </div>
@@ -310,37 +310,31 @@ export default function Home() {
           <div className="wrap">
             <div className="sec-head reveal">
               <div className="sec-num">05</div>
-              <p className="sec-eyebrow">The Engines</p>
+              <p className="sec-eyebrow">One Offering</p>
               <h2 className="sec-title">Core Programmatic Topologies</h2>
             </div>
             <div className="col">
-              <p className="lead reveal">Hospitality at Downtone is a single, coherent ecosystem. Rather than executing rigid operational guidelines, each program is governed by a clear, unyielding structural boundary.</p>
+              <p className="lead reveal">Hospitality at Downtone is a single, coherent day-to-night offering, not a café and a bar sharing an address. Each program is governed by a clear, unyielding structural boundary.</p>
             </div>
 
             <div className="engine reveal">
-              <h3>The Coffee Engine</h3>
+              <h3>The Beverage Program</h3>
               <ul>
-                <li><span className="et">The Daytime Anchor</span><p>Functions as the primary vehicle for building immediate daytime trust and neighborhood routine.</p></li>
-                <li><span className="et">Service Style</span><p>Driven by unpretentious counter service built for ease, recognition, and zero pretension.</p></li>
+                <li><span className="et">The Daytime Anchor</span><p>Coffee is the primary vehicle for building immediate daytime trust and neighborhood routine, served with unpretentious counter service built for ease and recognition.</p></li>
                 <li><span className="et">Sourcing Architecture</span><p>Relies on long-term roasting relationships and consistency. We explicitly reject hyper-frequent, elite menu rotations that foster gatekeeping, favoring a daily ritual regulars can trust.</p></li>
-              </ul>
-            </div>
-
-            <div className="engine reveal">
-              <h3>The Beverage Engine</h3>
-              <ul>
+                <li><span className="et">The Bridge</span><p>A curated, intentional tea program runs alongside coffee and the bar, carrying the room from day into night without a handover.</p></li>
                 <li><span className="et">The Cocktail Thesis</span><p>Focused entirely on balance, drinkability, and human connection rather than mixological spectacle, utilizing high-precision classic templates.</p></li>
-                <li><span className="et">The Fluid Pillars</span><p>Spans a curated, intentional tea program alongside standard bar operations to seamlessly bridge day-to-night states.</p></li>
                 <li><span className="et">The Low / Non-Alcoholic Charter</span><p>Teas and non-alcoholic drinks receive identical attention, premium ice/glassware, and presentation weight to ensure inclusive hospitality across all dayparts.</p></li>
+                <li><span className="et">One Program</span><p>Beverage leads the room and the economics from open to close. It is planned, staffed, and measured as one program across the day.</p></li>
               </ul>
             </div>
 
             <div className="engine reveal">
               <h3>The Food Program</h3>
               <ul>
-                <li><span className="et">The Supportive Role</span><p>Operates purely as a friction-reducer to support beverage profiles and extend neighborhood dwell times.</p></li>
+                <li><span className="et">A Proper Meal</span><p>Food is part of the offering in its own right, not an accompaniment. At any point in the day there is enough on the menu to sit down to a proper meal. Downtone remains beverage-led and is not a restaurant.</p></li>
                 <li><span className="et">The Kitchen Guardrail</span><p>Governed by a strict "No Open Flame" guardrail—utilizing a zero-hood, small-footprint assembly layout. There are no gas lines or multi-cook lines.</p></li>
-                <li><span className="et">Culinary Topology</span><p>High-quality, operationally disciplined room-temperature fare (conservas, artisan breads, boards) ensures zero execution lag and light overhead.</p></li>
+                <li><span className="et">Culinary Topology</span><p>A high-quality menu built inside that constraint: operationally disciplined, substantial enough to eat as a meal, and designed for zero execution lag.</p></li>
               </ul>
             </div>
 
@@ -384,8 +378,8 @@ export default function Home() {
                 <p>Functions as a neighborhood café by day and an intentional cocktail/listening environment by night. The transition is gradual, executed through shifts in light, sound, and energy rather than theatrical transformation. It comfortably accommodates a ten-minute visit or a three-hour stay.</p>
               </div>
               <div className="phase">
-                <div className="pn">Basement <em>The Depth</em></div>
-                <p>Complements the ground floor by creating space for deeper listening, private experiences, cultural programming, and experimentation. The Basement expands what Downtone can be while maintaining the exact same dedication to acoustic intimacy, comfortable seating, and controlled capacity as the ground floor—intentionally avoiding the high-volume volatility, density, and crowd dynamics of a traditional nightlife venue. It adds conceptual depth without placing pressure on the main room to constantly perform.</p>
+                <div className="pn">Cellar <em>The Depth</em></div>
+                <p>All programming lives in the cellar; for now, the ground floor hosts none. The cellar complements the ground floor by creating space for deeper listening, private experiences, cultural programming, and experimentation. The Cellar expands what Downtone can be while maintaining the exact same dedication to acoustic intimacy, comfortable seating, and controlled capacity as the ground floor—intentionally avoiding the high-volume volatility, density, and crowd dynamics of a traditional nightlife venue. It adds conceptual depth without placing pressure on the main room to constantly perform.</p>
               </div>
               <div className="phase">
                 <div className="pn">Sound Architecture</div>
@@ -395,8 +389,8 @@ export default function Home() {
 
             <div className="col">
               <h3 className="subhead reveal">Business Logic</h3>
-              <p className="reveal">Downtone is designed around repeat behavior and high-quality dwell time. The financial model benefits from continuous activity across the dayparts: morning coffee, afternoon social use, evening cocktails, and late-night cultural experiences.</p>
-              <p className="reveal">Rather than relying on nightlife volatility or high-volume turnover, the business relies on longer stays, neighborhood familiarity, beverage-led economics, and repeat visitation. The basement expands our opportunities without fundamentally altering the operating model.</p>
+              <p className="reveal">Downtone is designed around repeat behavior and high-quality dwell time. The financial model benefits from continuous activity across the dayparts: morning coffee, afternoon social use, evening cocktails, and late-night cultural experiences. We plan it as one day-to-night business with balanced revenue across those dayparts, not as a café and a bar with separate targets.</p>
+              <p className="reveal">Rather than relying on nightlife volatility or high-volume turnover, the business relies on longer stays, neighborhood familiarity, beverage-led economics, a food program that can carry a meal, and repeat visitation. The cellar expands our opportunities without fundamentally altering the operating model.</p>
               <p className="reveal"><strong>The ambition is not maximum throughput; it is a durable hospitality institution built through consistency.</strong></p>
             </div>
           </div>
