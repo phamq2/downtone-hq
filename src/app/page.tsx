@@ -341,6 +341,9 @@ export default function Home() {
                 <li><span className="et">Why Food</span><p>Food is what lets someone stay. It carries a guest from the afternoon into the evening without leaving to eat elsewhere, and it is the most direct way the room hosts.</p></li>
                 <li><span className="et">The Kitchen Guardrail</span><p>Governed by a strict "No Open Flame" guardrail—utilizing a zero-hood, small-footprint assembly layout. There are no gas lines or multi-cook lines.</p></li>
                 <li><span className="et">Culinary Topology</span><p>Small plates, hand-helds, and a few more substantial options, all built inside that constraint and designed for zero execution lag.</p></li>
+                <li><span className="et">Approachable</span><p>Familiar food that needs no explanation. The menu is not built around a single cuisine or a fusion concept.</p></li>
+                <li><span className="et">Easy Operations</span><p>Every dish can be prepped and plated from the small assembly kitchen without slowing service.</p></li>
+                <li><span className="et">Sustenance &amp; Value</span><p>Portions that properly feed people, priced so that eating here is an easy decision.</p></li>
               </ul>
             </div>
 
