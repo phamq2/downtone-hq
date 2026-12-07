@@ -62,7 +62,7 @@ export default function Home() {
               <h2 className="sec-title">The Bet</h2>
             </div>
             <div className="col">
-              <p className="reveal">Communal sound culture is hard to sustain at scale. The sound system tradition Downtone comes from treats sound as something shared—intentional, physical, and built around gathering rather than status. That ethos rarely survives growth. It either hardens into audiophile exclusivity, where the gear becomes the point and the room becomes a showroom, or it gets diluted into ordinary hospitality that treats music as background. The communal part is usually the first thing lost.</p>
+              <p className="reveal">Communal sound culture is hard to sustain at scale. The sound system tradition Downtone comes from treats sound as something shared—intentional, physical, and built around gathering rather than status. That ethos is hard to carry through growth. It tends to pull one of two ways: toward the equipment, where the system becomes the focus and the room turns inward, or toward ordinary hospitality, where music settles into the background. Either way, the communal part is usually the first thing to slip.</p>
               <p className="reveal">The common assumption is that this tradeoff is unavoidable: stay small and keep the integrity, or grow and lose it.</p>
             </div>
             <p className="pull reveal">We do not think that is true.</p>
