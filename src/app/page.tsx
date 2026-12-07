@@ -67,7 +67,7 @@ export default function Home() {
             </div>
             <p className="pull reveal">We do not think that is true.</p>
             <div className="col">
-              <p className="reveal">Downtone is built to prove that the communal ethos of sound system culture can become the foundation of a durable hospitality business. Not preserved as nostalgia or style, but expressed through everyday use, repeat behavior, and a room people still choose on a night when nothing is booked. <strong>Integrity and durability are not opposites if the room is built for both from the start.</strong></p>
+              <p className="reveal">Downtone is built to prove that the communal ethos of sound system culture can become the foundation of a durable hospitality business. Not preserved as nostalgia or style, but expressed through everyday use, repeat behavior, and a room that remains full and meaningful on an ordinary night. <strong>Integrity and durability are not opposites if the room is built for both from the start.</strong></p>
 
               <h3 className="subhead reveal">Why Now</h3>
               <p className="reveal">This project builds on the extensive lineage established through <em>Dub-Stuy</em> and <em>Sound Liberation Front</em> since 2008. Over nearly two decades, that work has cultivated deep relationships, operational experience, and undeniable cultural credibility rooted in music, hospitality, and community.</p>
