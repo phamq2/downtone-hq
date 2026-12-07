@@ -338,11 +338,11 @@ export default function Home() {
             <div className="engine reveal">
               <h3>The Food Program</h3>
               <ul>
-                <li><span className="et">Why Food</span><p>Food is what lets someone stay. It carries a guest from the afternoon into the evening without leaving to eat elsewhere, and it is the most direct way the room hosts.</p></li>
-                <li><span className="et">The Kitchen Guardrail</span><p>Governed by a strict "No Open Flame" guardrail—utilizing a zero-hood, small-footprint assembly layout. There are no gas lines or multi-cook lines.</p></li>
-                <li><span className="et">Culinary Topology</span><p>Small plates, hand-helds, and a few more substantial options, all built inside that constraint and designed for zero execution lag.</p></li>
-                <li><span className="et">Approachable</span><p>Familiar food that needs no explanation. The menu is not built around a single cuisine or a fusion concept.</p></li>
-                <li><span className="et">Easy Operations</span><p>Every dish can be prepped and plated from the small assembly kitchen without slowing service.</p></li>
+                <li><span className="et">Why Food</span><p>Food should be a reason to visit in its own right, not simply an accompaniment to drinks. It encourages people to linger, gather, share, and return.</p></li>
+                <li><span className="et">The Café Tradition</span><p>Drawn from European café culture: approachable, thoughtful, and adaptable to different moments of the day. The ambition is not to become a restaurant, but to offer the generosity and culinary substance of a proper café.</p></li>
+                <li><span className="et">The Kitchen Guardrail</span><p>Governed by a strict "No Open Flame" guardrail. A compact, technology-enabled kitchen delivers a meaningful culinary experience without the infrastructure and operational complexity of a traditional restaurant. There are no gas lines or multi-cook lines.</p></li>
+                <li><span className="et">Through the Day</span><p>From warm pastries and breakfast dishes to focaccia sandwiches, artisanal pizzas, and shareable small plates, the menu evolves naturally from morning through late night.</p></li>
+                <li><span className="et">Curation &amp; Execution</span><p>A tightly curated menu, quality ingredients, thoughtful preparation, and consistent execution. Every dish can be prepared without slowing service.</p></li>
                 <li><span className="et">Sustenance &amp; Value</span><p>Portions that properly feed people, priced so that eating here is an easy decision.</p></li>
               </ul>
             </div>
