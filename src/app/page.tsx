@@ -331,7 +331,7 @@ export default function Home() {
 
             <div className="engine food reveal">
               <h3>The Food Program</h3>
-              <p className="food-lead">Food is a reason to visit in its own right. Inspired by European café culture, it offers the generosity and substance of a proper café, and encourages people to linger, gather, share, and return.</p>
+              <p className="food-lead">Food is a reason to visit in its own right. It offers the generosity and substance of a proper café, and encourages people to linger, gather, share, and return.</p>
               <ul>
                 <li><span className="et">The Menu</span><p>Approachable and generous, from morning pastries to focaccia sandwiches, pizzas, and small plates at night. Portions that properly feed people, at a fair price.</p></li>
                 <li><span className="et">The Kitchen</span><p>Governed by a strict "No Open Flame" guardrail: no hood, no gas lines, no multi-cook lines. A compact, technology-enabled kitchen keeps the operation light.</p></li>
