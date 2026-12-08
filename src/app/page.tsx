@@ -410,7 +410,7 @@ export default function Home() {
               <p className="reveal">Downtone is part of a longer, historic lineage of communal sound culture. From Jamaican sound systems to historic neighborhood cafés, underground listening rooms, community record shops, social clubs, and radical gathering spaces, these environments have always provided far more than mere entertainment. They create deep belonging.</p>
               <p className="reveal">Our role is not simply to manage and operate a commercial venue. Our role is to steward a physical room where human beings can consistently gather, listen, learn, and connect.</p>
             </div>
-            <p className="pull reveal">If we succeed, Downtone integrates into the permanent cultural fabric of New York — not because it is exclusive, rare, or extraordinary, but because it becomes useful, familiar, and loved.</p>
+            <p className="pull pull-close reveal">If we succeed, Downtone integrates into the permanent cultural fabric of New York — not because it is exclusive, rare, or extraordinary, but because it becomes useful, familiar, and loved.</p>
           </div>
         </section>
 

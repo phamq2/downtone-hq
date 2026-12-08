@@ -243,6 +243,10 @@ body::after {
   color: var(--rd-accent);
 }
 
+.section p.pull-close {
+  font-size: clamp(24px, 2.6vw, 34px); line-height: 1.25; max-width: 30ch;
+}
+
 /* ---- Ambition blockquote ------------------------------------------------- */
 .ambition {
   margin: 64px 0; padding: 40px 0 40px 40px;
