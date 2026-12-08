@@ -379,6 +379,10 @@ export default function Home() {
 
             <div className="phases wide-block reveal">
               <div className="phase">
+                <div className="pn">Street Presence <em>The Threshold</em></div>
+                <p>The room should read clearly from the sidewalk. By day it is bright, open, and plainly welcoming, a place anyone can walk into without knowing anything about it. At night it grows more intimate without closing itself off: warm light and visible life inside, never blacked-out windows or a door you have to know about.</p>
+              </div>
+              <div className="phase">
                 <div className="pn">Ground Floor <em>The Heart</em></div>
                 <p>Functions as a neighborhood café by day and an intentional cocktail/listening environment by night. The transition is gradual, executed through shifts in light, sound, and energy rather than theatrical transformation. It comfortably accommodates a ten-minute visit or a three-hour stay.</p>
               </div>
