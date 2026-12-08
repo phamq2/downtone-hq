@@ -360,7 +360,7 @@ table.matrix tbody td:first-child {
 .engine.two ul { grid-template-columns: repeat(2, 1fr); }
 .engine li .et { display: block; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--rd-accent); margin-bottom: 10px; }
 .engine li p { margin: 0; font-size: 17px; line-height: 1.55; max-width: none; }
-.engine p.food-lead { font-size: 19px; line-height: 1.6; color: var(--rd-fg); max-width: 40em; margin: 0 0 32px; }
+.engine p.engine-lead { font-size: 19px; line-height: 1.6; color: var(--rd-fg); max-width: 40em; margin: 0 0 32px; }
 @media (max-width: 860px) { .engine ul, .engine.two ul { grid-template-columns: 1fr; gap: 24px; } }
 
 /* ====================================================================== */

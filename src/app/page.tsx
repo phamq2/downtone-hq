@@ -313,17 +313,19 @@ export default function Home() {
 
             <div className="engine reveal">
               <h3>The Coffee Engine</h3>
+              <p className="engine-lead">Coffee is the primary vehicle for building immediate daytime trust and neighborhood routine.</p>
               <ul>
-                <li><span className="et">The Daytime Anchor</span><p>Functions as the primary vehicle for building immediate daytime trust and neighborhood routine.</p></li>
+                <li><span className="et">The Menu</span><p>A short, steady menu: a daily ritual regulars can trust, not a rotation to keep up with.</p></li>
                 <li><span className="et">Service Style</span><p>Driven by unpretentious counter service built for ease, recognition, and zero pretension.</p></li>
-                <li><span className="et">Sourcing Architecture</span><p>Relies on long-term roasting relationships and consistency. We explicitly reject hyper-frequent, elite menu rotations that foster gatekeeping, favoring a daily ritual regulars can trust.</p></li>
+                <li><span className="et">Sourcing Architecture</span><p>Relies on long-term roasting relationships and consistency. We explicitly reject hyper-frequent, elite menu rotations that foster gatekeeping.</p></li>
               </ul>
             </div>
 
             <div className="engine reveal">
               <h3>The Beverage Engine</h3>
+              <p className="engine-lead">The cocktail program is focused entirely on balance, drinkability, and human connection rather than mixological spectacle.</p>
               <ul>
-                <li><span className="et">The Cocktail Thesis</span><p>Focused entirely on balance, drinkability, and human connection rather than mixological spectacle, utilizing high-precision classic templates.</p></li>
+                <li><span className="et">The Menu</span><p>Built on high-precision classic templates, and kept short and focused.</p></li>
                 <li><span className="et">The Fluid Pillars</span><p>Spans a curated, intentional tea program alongside standard bar operations to seamlessly bridge day-to-night states.</p></li>
                 <li><span className="et">The Low / Non-Alcoholic Charter</span><p>Teas and non-alcoholic drinks receive identical attention, premium ice/glassware, and presentation weight to ensure inclusive hospitality across all dayparts.</p></li>
               </ul>
@@ -331,7 +333,7 @@ export default function Home() {
 
             <div className="engine food reveal">
               <h3>The Food Program</h3>
-              <p className="food-lead">Food is a reason to visit in its own right. It offers the generosity and substance of a proper café, and encourages people to linger, gather, share, and return.</p>
+              <p className="engine-lead">Food is a reason to visit in its own right. It offers the generosity and substance of a proper café, and encourages people to linger, gather, share, and return.</p>
               <ul>
                 <li><span className="et">The Menu</span><p>Approachable and generous, from morning pastries to focaccia sandwiches, pizzas, and small plates at night. Portions that properly feed people, at a fair price.</p></li>
                 <li><span className="et">The Kitchen</span><p>Governed by a strict "No Open Flame" guardrail: no hood, no gas lines, no multi-cook lines. A compact, technology-enabled kitchen keeps the operation light.</p></li>
