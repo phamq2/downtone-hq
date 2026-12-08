@@ -1,19 +1,8 @@
 import Image from 'next/image'
 import ProgressBar from '@/components/ProgressBar'
 import SideNav from '@/components/SideNav'
-import Carousel from '@/components/Carousel'
 import TweaksPanel from '@/components/TweaksPanel'
 import ScrollReveal from '@/components/ScrollReveal'
-
-const CAROUSEL_SLIDES = [
-  { type: 'image' as const, src: '/brand/photos/archive/build-2011-mural.jpg', alt: 'Sanding the scoop cabinets' },
-  { type: 'image' as const, src: '/brand/photos/archive/drivers.jpg', alt: 'The 18-inch drivers laid out before assembly' },
-  { type: 'image' as const, src: '/brand/photos/archive/cabinets-progress.jpg', alt: 'Speaker cabinets under construction' },
-  { type: 'image' as const, src: '/brand/photos/archive/horns.jpg', alt: 'Curved mid-range horn cabinets' },
-  { type: 'image' as const, src: '/brand/photos/archive/assembling.jpg', alt: 'Wiring the speaker stack' },
-  { type: 'image' as const, src: '/brand/photos/archive/stack-finished.jpg', alt: 'The finished Sound Liberation Front system' },
-  { type: 'video' as const, src: '/brand/videos/lot-block-party.mp4', poster: '/brand/photos/archive/lot-night.jpg' },
-]
 
 export default function Home() {
   return (
@@ -47,11 +36,17 @@ export default function Home() {
 
       <main>
         {/* Lineage carousel */}
-        <Carousel
-          eyebrow="Since 2011"
-          title="Bringing sound to the people, room by room."
-          slides={CAROUSEL_SLIDES}
-        />
+        <figure className="archive-figure archive-plate reveal">
+          <p className="af-eyebrow">The Lineage</p>
+          <div className="ap-frame">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/brand/photos/archive/lineage-hero.jpg"
+              alt="A selector holds up a record at a sound system dance while the crowd looks on"
+            />
+          </div>
+          <figcaption className="af-credit">Photographer and source to be confirmed</figcaption>
+        </figure>
 
         {/* 00 · The Bet */}
         <section className="section" id="bet" data-section="">

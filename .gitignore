@@ -5,3 +5,6 @@ next-env.d.ts
 .DS_Store
 *.local
 .env*
+
+# Archival photo kept out of the public repo until its rights are confirmed
+public/brand/photos/archive/lineage-hero.jpg
