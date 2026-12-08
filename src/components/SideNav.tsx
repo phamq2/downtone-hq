@@ -5,9 +5,9 @@ import { useEffect, useRef, useState } from 'react'
 const SECTIONS = [
   { id: 'bet',       n: '00', t: 'The Bet' },
   { id: 'what',      n: '01', t: 'What Is Downtone' },
-  { id: 'rhythm',    n: '02', t: 'Daily Rhythm' },
-  { id: 'thesis',    n: '03', t: 'Founding Thesis' },
-  { id: 'principles',n: '04', t: 'Principles' },
+  { id: 'thesis',    n: '02', t: 'Founding Thesis' },
+  { id: 'principles',n: '03', t: 'Principles' },
+  { id: 'rhythm',    n: '04', t: 'Daily Rhythm' },
   { id: 'programs',  n: '05', t: 'Hospitality' },
   { id: 'room',      n: '06', t: 'The Room' },
   { id: 'lineage',   n: '07', t: 'Lineage' },

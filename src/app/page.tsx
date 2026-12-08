@@ -66,7 +66,7 @@ export default function Home() {
 
               <h3 className="subhead reveal">Why Now</h3>
               <p className="reveal">This project builds on the extensive lineage established through <em>Dub-Stuy</em> and <em>Sound Liberation Front</em> since 2008. Over nearly two decades, that work has cultivated deep relationships, operational experience, and cultural credibility rooted in music, hospitality, and community.</p>
-              <p className="reveal">At the same time, listening culture has increasingly drifted toward exclusivity and technical fetishism, while hospitality has drifted toward sameness and transaction. We have built temporary versions of this experience many times; we have simply never had a permanent home for it. 301 Grand Street is the first moment where the location, timing, community, and foundation align.</p>
+              <p className="reveal">We have built temporary versions of this experience many times; we have simply never had a permanent home for it. 301 Grand Street is the first moment where the location, timing, community, and foundation align.</p>
 
               <h3 className="subhead reveal">Stewardship &amp; The Team</h3>
               <p className="reveal">A room can have DIY aesthetics. Few have DIY structure. The difference is <strong>authorship</strong>.</p>
@@ -125,74 +125,11 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 02 · Daily Rhythm */}
-        <section className="section" id="rhythm" data-section="">
-          <div className="wrap">
-            <div className="sec-head reveal">
-              <div className="sec-num">02</div>
-              <p className="sec-eyebrow">Environmental Calibration</p>
-              <h2 className="sec-title">Daily Rhythm &amp; Environmental Calibration</h2>
-            </div>
-            <div className="col">
-              <p className="lead reveal">The room evolves naturally throughout the day, transitioning through environmental states via precise operational levers rather than theatrical shifts. Coffee, beverage, food, listening, and hospitality remain different expressions of the exact same room.</p>
-            </div>
-
-            <div className="phases wide-block reveal">
-              <div className="phase">
-                <div className="pn">Morning <em>Routine</em></div>
-                <p>Bright, daylight-dominated, and calm. Built around neighborhood rituals, quick transactions, and focused, individual utility. Sound is spacious and low-decibel (ambient, sparse dub, acoustic fields).</p>
-              </div>
-              <div className="phase">
-                <div className="pn">Afternoon <em>The Softening</em></div>
-                <p>The transition from transactional speed to longer dwell times. Staff raise the acoustic floor with mid-tempo grooves and tactile instrumentals, subtly softening the physical environment to prioritize face-to-face social interaction.</p>
-              </div>
-              <div className="phase">
-                <div className="pn">Evening <em>The Pivot</em></div>
-                <p>Executed systematically at sunset. Coffee operations clear away, lighting drops to warm architectural accents, and the sound system claims the room's energy at an engaging, physical volume that still leaves effortless space for intimate conversation.</p>
-              </div>
-              <div className="phase">
-                <div className="pn">Late Evening <em>The Immersion</em></div>
-                <p>Minimal, atmospheric lighting and deep, long-form listening choices (full album sides, continuous dub sets). Capacity and volume are strictly managed to preserve collective attention and acoustic comfort.</p>
-              </div>
-            </div>
-
-            <div className="matrix-wrap reveal">
-              <table className="matrix">
-                <thead>
-                  <tr>
-                    <th>Attribute</th>
-                    <th>Morning <span className="ph">Routine</span></th>
-                    <th>Afternoon <span className="ph">The Softening</span></th>
-                    <th>Evening <span className="ph">The Pivot</span></th>
-                    <th>Late Evening <span className="ph">The Immersion</span></th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr><td>Primary Guests</td><td>Regulars &amp; remote work</td><td>Explorers &amp; locals</td><td>Groups &amp; after-work</td><td>Enthusiasts &amp; community</td></tr>
-                  <tr><td>Sound</td><td>Unobtrusive, warm</td><td>Rhythmic, present</td><td>Engaging, intentional</td><td>Deep listening, dynamic</td></tr>
-                  <tr><td>Lighting</td><td>Natural, bright</td><td>Softening daylight</td><td>Intimate, warm</td><td>Dark, atmospheric</td></tr>
-                  <tr><td>Social Energy</td><td>Individual activity</td><td>Overlapping focus</td><td>Active conversation</td><td>Collective attention</td></tr>
-                  <tr><td>Hospitality Goal</td><td>Consistency, ease</td><td>Dwell time, comfort</td><td>Hosting, generosity</td><td>Stewardship, atmosphere</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </section>
-
-        <div className="band reveal">
-          <Image src="/brand/photos/coffee-cup.jpg" alt="Espresso pulling into a Downtone cup" fill style={{ objectFit: 'cover' }} />
-          <div className="scrim" />
-          <div className="band-cap">
-            <p className="k">Morning — Routine</p>
-            <p className="q">A daily ritual regulars can trust. Not a rotation to keep up with.</p>
-          </div>
-        </div>
-
-        {/* 03 · Founding Thesis */}
+        {/* 02 · Founding Thesis */}
         <section className="section" id="thesis" data-section="">
           <div className="wrap">
             <div className="sec-head reveal">
-              <div className="sec-num">03</div>
+              <div className="sec-num">02</div>
               <p className="sec-eyebrow">Cultural Cause</p>
               <h2 className="sec-title">Founding Thesis &amp; Cultural Cause</h2>
             </div>
@@ -215,11 +152,11 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 04 · Operating Principles */}
+        {/* 03 · Operating Principles */}
         <section className="section" id="principles" data-section="">
           <div className="wrap">
             <div className="sec-head reveal">
-              <div className="sec-num">04</div>
+              <div className="sec-num">03</div>
               <p className="sec-eyebrow">Principles &amp; Guardrails</p>
               <h2 className="sec-title">Operating Principles &amp; Guardrails</h2>
             </div>
@@ -299,40 +236,103 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 05 · Core Programmatic Topologies */}
+        {/* 04 · Daily Rhythm */}
+        <section className="section" id="rhythm" data-section="">
+          <div className="wrap">
+            <div className="sec-head reveal">
+              <div className="sec-num">04</div>
+              <p className="sec-eyebrow">Environmental Calibration</p>
+              <h2 className="sec-title">Daily Rhythm &amp; Environmental Calibration</h2>
+            </div>
+            <div className="col">
+              <p className="lead reveal">The room evolves naturally throughout the day, transitioning through environmental states via precise operational levers rather than theatrical shifts. Coffee, beverage, food, listening, and hospitality remain different expressions of the exact same room.</p>
+            </div>
+
+            <div className="phases wide-block reveal">
+              <div className="phase">
+                <div className="pn">Morning <em>Routine</em></div>
+                <p>Bright, daylight-dominated, and calm. Built around neighborhood rituals, quick transactions, and focused, individual utility. Sound is spacious and low-decibel (ambient, sparse dub, acoustic fields).</p>
+              </div>
+              <div className="phase">
+                <div className="pn">Afternoon <em>The Softening</em></div>
+                <p>The transition from transactional speed to longer dwell times. Staff raise the acoustic floor with mid-tempo grooves and tactile instrumentals, subtly softening the physical environment to prioritize face-to-face social interaction.</p>
+              </div>
+              <div className="phase">
+                <div className="pn">Evening <em>The Pivot</em></div>
+                <p>Executed systematically at sunset. Coffee operations clear away, lighting drops to warm architectural accents, and the sound system claims the room's energy at an engaging, physical volume that still leaves effortless space for intimate conversation.</p>
+              </div>
+              <div className="phase">
+                <div className="pn">Late Evening <em>The Immersion</em></div>
+                <p>Minimal, atmospheric lighting and deep, long-form listening choices (full album sides, continuous dub sets). Capacity and volume are strictly managed to preserve collective attention and acoustic comfort.</p>
+              </div>
+            </div>
+
+            <div className="matrix-wrap reveal">
+              <table className="matrix">
+                <thead>
+                  <tr>
+                    <th>Attribute</th>
+                    <th>Morning <span className="ph">Routine</span></th>
+                    <th>Afternoon <span className="ph">The Softening</span></th>
+                    <th>Evening <span className="ph">The Pivot</span></th>
+                    <th>Late Evening <span className="ph">The Immersion</span></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Primary Guests</td><td>Regulars &amp; remote work</td><td>Explorers &amp; locals</td><td>Groups &amp; after-work</td><td>Enthusiasts &amp; community</td></tr>
+                  <tr><td>Sound</td><td>Unobtrusive, warm</td><td>Rhythmic, present</td><td>Engaging, intentional</td><td>Deep listening, dynamic</td></tr>
+                  <tr><td>Lighting</td><td>Natural, bright</td><td>Softening daylight</td><td>Intimate, warm</td><td>Dark, atmospheric</td></tr>
+                  <tr><td>Social Energy</td><td>Individual activity</td><td>Overlapping focus</td><td>Active conversation</td><td>Collective attention</td></tr>
+                  <tr><td>Hospitality Goal</td><td>Consistency, ease</td><td>Dwell time, comfort</td><td>Hosting, generosity</td><td>Stewardship, atmosphere</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <div className="band reveal">
+          <Image src="/brand/photos/coffee-cup.jpg" alt="Espresso pulling into a Downtone cup" fill style={{ objectFit: 'cover' }} />
+          <div className="scrim" />
+          <div className="band-cap">
+            <p className="k">Morning — Routine</p>
+            <p className="q">A daily ritual regulars can trust. Not a rotation to keep up with.</p>
+          </div>
+        </div>
+
+        {/* 05 · Hospitality */}
         <section className="section" id="programs" data-section="">
           <div className="wrap">
             <div className="sec-head reveal">
               <div className="sec-num">05</div>
-              <p className="sec-eyebrow">The Engines</p>
-              <h2 className="sec-title">Core Programmatic Topologies</h2>
+              <p className="sec-eyebrow">The Programs</p>
+              <h2 className="sec-title">Hospitality</h2>
             </div>
             <div className="col">
-              <p className="lead reveal">Hospitality at Downtone is a single, coherent ecosystem. Rather than executing rigid operational guidelines, each program is governed by a clear, unyielding structural boundary.</p>
+              <p className="lead reveal">Coffee, the bar, food, and floor service are four expressions of one room. Each is held to a few clear commitments.</p>
             </div>
 
             <div className="engine reveal">
-              <h3>The Coffee Engine</h3>
+              <h3>Coffee</h3>
               <p className="engine-lead">Coffee is the primary vehicle for building immediate daytime trust and neighborhood routine.</p>
               <ul>
                 <li><span className="et">The Menu</span><p>A short, steady menu that rarely changes.</p></li>
                 <li><span className="et">Service Style</span><p>Driven by unpretentious counter service built for ease, recognition, and zero pretension.</p></li>
-                <li><span className="et">Sourcing Architecture</span><p>Relies on long-term roasting relationships and consistency. We explicitly reject hyper-frequent, elite menu rotations that foster gatekeeping.</p></li>
+                <li><span className="et">Sourcing</span><p>Relies on long-term roasting relationships and consistency. We explicitly reject hyper-frequent, elite menu rotations that foster gatekeeping.</p></li>
               </ul>
             </div>
 
             <div className="engine reveal">
-              <h3>The Beverage Engine</h3>
+              <h3>The Bar</h3>
               <p className="engine-lead">The cocktail program is focused entirely on balance, drinkability, and human connection rather than mixological spectacle.</p>
               <ul>
                 <li><span className="et">The Menu</span><p>Built on high-precision classic templates, and kept short and focused.</p></li>
-                <li><span className="et">The Fluid Pillars</span><p>Spans a curated, intentional tea program alongside standard bar operations to seamlessly bridge day-to-night states.</p></li>
-                <li><span className="et">The Low / Non-Alcoholic Charter</span><p>Teas and non-alcoholic drinks receive identical attention, premium ice/glassware, and presentation weight to ensure inclusive hospitality across all dayparts.</p></li>
+                <li><span className="et">Tea</span><p>A curated, intentional tea program runs alongside the bar and carries the room from day into night.</p></li>
+                <li><span className="et">Low &amp; No Alcohol</span><p>Teas and non-alcoholic drinks receive identical attention, premium ice/glassware, and presentation weight to ensure inclusive hospitality across all dayparts.</p></li>
               </ul>
             </div>
 
             <div className="engine food reveal">
-              <h3>The Food Program</h3>
+              <h3>Food</h3>
               <p className="engine-lead">Food is a reason to visit in its own right. It offers the generosity and substance of a proper café, and encourages people to linger, gather, share, and return.</p>
               <ul>
                 <li><span className="et">The Menu</span><p>Approachable and generous, from morning pastries to focaccia sandwiches, pizzas, and small plates at night. Portions that properly feed people, at a fair price.</p></li>
@@ -342,7 +342,7 @@ export default function Home() {
             </div>
 
             <div className="engine reveal">
-              <h3>Floor Service Architecture</h3>
+              <h3>Floor Service</h3>
               <p className="engine-lead">Floor service prioritizes natural generosity over performance or rigid hospitality rules.</p>
               <ul>
                 <li><span className="et">Hosting, Not Servicing</span><p>Guests are hosted, not processed: welcomed, recognized, and never rushed.</p></li>
@@ -397,9 +397,7 @@ export default function Home() {
 
             <div className="col">
               <h3 className="subhead reveal">Business Logic</h3>
-              <p className="reveal">Downtone is designed around repeat behavior and high-quality dwell time. The financial model benefits from continuous activity across the dayparts: morning coffee, afternoon social use, evening cocktails, and late-night cultural experiences. Revenue is balanced across those dayparts as one day-to-night offering.</p>
-              <p className="reveal">Rather than relying on nightlife volatility or high-volume turnover, the business relies on longer stays, neighborhood familiarity, beverage-led economics, and repeat visitation. The cellar expands our opportunities without fundamentally altering the operating model.</p>
-              <p className="reveal"><strong>The ambition is not maximum throughput; it is a durable hospitality institution built through consistency.</strong></p>
+              <p className="reveal">The business earns across the whole day, from morning coffee to late-night listening, and is beverage-led: it relies on longer stays and people coming back, not nightlife volatility or high turnover. The cellar adds to it without changing the operating model.</p>
             </div>
           </div>
         </section>
