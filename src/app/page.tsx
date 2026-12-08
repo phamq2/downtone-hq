@@ -362,13 +362,13 @@ export default function Home() {
           </div>
         </div>
 
-        {/* 06 · The Room & Business Logic */}
+        {/* 06 · The Room */}
         <section className="section" id="room" data-section="">
           <div className="wrap">
             <div className="sec-head reveal">
               <div className="sec-num">06</div>
-              <p className="sec-eyebrow">Space &amp; Business Logic</p>
-              <h2 className="sec-title">The Room &amp; Business Logic</h2>
+              <p className="sec-eyebrow">Space</p>
+              <h2 className="sec-title">The Room</h2>
             </div>
 
             <h3 className="subhead reveal">Spatial Architecture &amp; Design Ethos</h3>
@@ -395,10 +395,6 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="col">
-              <h3 className="subhead reveal">Business Logic</h3>
-              <p className="reveal">The business earns across the whole day, from morning coffee to late-night listening, and is beverage-led: it relies on longer stays and people coming back, not nightlife volatility or high turnover. The cellar adds to it without changing the operating model.</p>
-            </div>
           </div>
         </section>
 
