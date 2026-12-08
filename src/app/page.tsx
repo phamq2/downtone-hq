@@ -65,12 +65,12 @@ export default function Home() {
               <p className="reveal">Downtone is built to prove that the communal ethos of sound system culture can become the foundation of a durable hospitality business. Not preserved as nostalgia or style, but expressed through everyday use, repeat behavior, and a room that remains full and meaningful on an ordinary night. <strong>Integrity and durability are not opposites if the room is built for both from the start.</strong></p>
 
               <h3 className="subhead reveal">Why Now</h3>
-              <p className="reveal">This project builds on the extensive lineage established through <em>Dub-Stuy</em> and <em>Sound Liberation Front</em> since 2008. Over nearly two decades, that work has cultivated deep relationships, operational experience, and undeniable cultural credibility rooted in music, hospitality, and community.</p>
-              <p className="reveal">At the same time, listening culture has increasingly drifted toward exclusivity and technical fetishism, while hospitality has drifted toward sameness and transaction. We have built temporary versions of this experience many times; we have simply never had a permanent home for it. 301 Grand Street is the first moment where the location, timing, community, and foundation perfectly align.</p>
+              <p className="reveal">This project builds on the extensive lineage established through <em>Dub-Stuy</em> and <em>Sound Liberation Front</em> since 2008. Over nearly two decades, that work has cultivated deep relationships, operational experience, and cultural credibility rooted in music, hospitality, and community.</p>
+              <p className="reveal">At the same time, listening culture has increasingly drifted toward exclusivity and technical fetishism, while hospitality has drifted toward sameness and transaction. We have built temporary versions of this experience many times; we have simply never had a permanent home for it. 301 Grand Street is the first moment where the location, timing, community, and foundation align.</p>
 
               <h3 className="subhead reveal">Stewardship &amp; The Team</h3>
               <p className="reveal">A room can have DIY aesthetics. Few have DIY structure. The difference is <strong>authorship</strong>.</p>
-              <p className="reveal">Downtone is not a founder's room operated by hired staff. It is built to be authored by the people who shape it—which is why the core team holds a real stake in it, not just a role. The ethos is not carried by the sound system or the design; it is carried by the people responsible for the room and how they choose to steward it over time. The institution matters more than any individual. The core team isn't merely executing a vision; we are building an institution designed to mean something ten years from now.</p>
+              <p className="reveal">Downtone is not a founder's room operated by hired staff. It is built to be authored by the people who shape it—which is why the core team holds a real stake in it, not just a role. The ethos is not carried by the sound system or the design; it is carried by the people responsible for the room and how they choose to steward it over time. The institution matters more than any individual. The core team isn't merely executing a vision; we are building an institution designed to last.</p>
             </div>
           </div>
         </section>
@@ -144,7 +144,7 @@ export default function Home() {
               </div>
               <div className="phase">
                 <div className="pn">Afternoon <em>The Softening</em></div>
-                <p>The transition from transactional speed to longer dwell times. Staff raise the acoustic floor with mid-tempo grooves and tactile instrumentals, subtly softening the physical environment to prioritize face-to-face social interaction over corporate video calls.</p>
+                <p>The transition from transactional speed to longer dwell times. Staff raise the acoustic floor with mid-tempo grooves and tactile instrumentals, subtly softening the physical environment to prioritize face-to-face social interaction.</p>
               </div>
               <div className="phase">
                 <div className="pn">Evening <em>The Pivot</em></div>
@@ -162,9 +162,9 @@ export default function Home() {
                   <tr>
                     <th>Attribute</th>
                     <th>Morning <span className="ph">Routine</span></th>
-                    <th>Afternoon <span className="ph">Transition</span></th>
-                    <th>Evening <span className="ph">Social Center</span></th>
-                    <th>Late Evening <span className="ph">Immersive</span></th>
+                    <th>Afternoon <span className="ph">The Softening</span></th>
+                    <th>Evening <span className="ph">The Pivot</span></th>
+                    <th>Late Evening <span className="ph">The Immersion</span></th>
                   </tr>
                 </thead>
                 <tbody>
@@ -202,7 +202,7 @@ export default function Home() {
 
               <h3 className="subhead reveal">The Communal Medium</h3>
               <p className="reveal">Sound has historically been a communal medium. For generations, people gathered around radios, dancehalls, sound systems, record stores, clubs, concerts, and living rooms. Listening was fundamentally social—an act of shared presence.</p>
-              <p className="reveal">Today, much of listening has become individualized, siloed through headphones, algorithms, and personal devices. Downtone does not exist because listening bars are a trend, or because sound systems are aesthetically pleasing. It exists to build a contemporary space for communal listening: culturally valuable, humanly necessary, and increasingly rare.</p>
+              <p className="reveal">Today, much of listening has become individualized, siloed through headphones, algorithms, and personal devices. Downtone does not exist because listening bars are a trend, or because sound systems are aesthetically pleasing. It exists to build a contemporary space for communal listening: culturally valuable and increasingly rare.</p>
 
               <h3 className="subhead reveal">Institutional Horizon</h3>
               <p className="reveal">We believe cultural institutions are formed through consistency rather than novelty, ritual rather than spectacle, stewardship rather than temporary ownership. Our success is not measured by an opening-weekend spike, press coverage, or social media visibility. It is measured by whether the room steadily becomes more valuable to its community through everyday use.</p>
@@ -271,7 +271,7 @@ export default function Home() {
                 <div className="tn">Programming <em>↔</em> Everyday Gravity</div>
                 <div className="rp">
                   <p className="risk"><span className="k">Risk</span>Programming becomes the product, and the room loses energy when nothing special is booked.</p>
-                  <p><span className="k">Position</span>Programming should deepen the room, not carry it. All of it lives in the cellar; for now the ground floor hosts none and must work on its own.</p>
+                  <p><span className="k">Position</span>Programming should deepen the room, not carry it. It lives in the cellar; the ground floor must work on its own.</p>
                 </div>
               </div>
               <div className="guard">
@@ -315,7 +315,7 @@ export default function Home() {
               <h3>The Coffee Engine</h3>
               <p className="engine-lead">Coffee is the primary vehicle for building immediate daytime trust and neighborhood routine.</p>
               <ul>
-                <li><span className="et">The Menu</span><p>A short, steady menu: a daily ritual regulars can trust, not a rotation to keep up with.</p></li>
+                <li><span className="et">The Menu</span><p>A short, steady menu that rarely changes.</p></li>
                 <li><span className="et">Service Style</span><p>Driven by unpretentious counter service built for ease, recognition, and zero pretension.</p></li>
                 <li><span className="et">Sourcing Architecture</span><p>Relies on long-term roasting relationships and consistency. We explicitly reject hyper-frequent, elite menu rotations that foster gatekeeping.</p></li>
               </ul>
@@ -345,7 +345,7 @@ export default function Home() {
               <h3>Floor Service Architecture</h3>
               <p className="engine-lead">Floor service prioritizes natural generosity over performance or rigid hospitality rules.</p>
               <ul>
-                <li><span className="et">Hosting, Not Servicing</span><p>Guests are hosted, not processed. People should feel comfortable before they feel impressed.</p></li>
+                <li><span className="et">Hosting, Not Servicing</span><p>Guests are hosted, not processed: welcomed, recognized, and never rushed.</p></li>
                 <li><span className="et">Adaptive Presence</span><p>Service is highly contextual—knowing when to engage warmly to deconstruct a vinyl record, tea origin, or beverage profile, and when to step back entirely to let the physical atmosphere carry the conversation.</p></li>
                 <li><span className="et">Through the Day</span><p>The role shifts with the room: ease and consistency in the morning, generosity in the evening, stewardship of the atmosphere late at night.</p></li>
               </ul>
@@ -372,8 +372,7 @@ export default function Home() {
             </div>
 
             <h3 className="subhead reveal">Spatial Architecture &amp; Design Ethos</h3>
-            <p className="pull reveal">Luxury listening culture individualizes sound. Downtone communalizes it.</p>
-            <div className="col">
+                        <div className="col">
               <p className="reveal">The room must feel deeply rooted rather than curated for display. We explicitly favor tactile materials that age gracefully, hardware systems that honestly reveal their mechanical construction, and an architectural space that invites participation over passive admiration. Sound is never presented as a luxury trophy object; it is offered purely as a shared experience.</p>
             </div>
 
@@ -384,7 +383,7 @@ export default function Home() {
               </div>
               <div className="phase">
                 <div className="pn">Ground Floor <em>The Heart</em></div>
-                <p>Functions as a neighborhood café by day and an intentional cocktail/listening environment by night. The transition is gradual, executed through shifts in light, sound, and energy rather than theatrical transformation. It comfortably accommodates a ten-minute visit or a three-hour stay.</p>
+                <p>Functions as a neighborhood café by day and an intentional cocktail/listening environment by night. It comfortably accommodates a ten-minute visit or a three-hour stay.</p>
               </div>
               <div className="phase">
                 <div className="pn">Cellar <em>The Depth</em></div>
@@ -392,7 +391,7 @@ export default function Home() {
               </div>
               <div className="phase">
                 <div className="pn">Sound Architecture</div>
-                <p>Sound is treated as part of the architecture. We reject nightclub volume and technical spectacle. The system is visible enough to communicate intention, but integrated enough to support conversation, pacing, and atmosphere. Good sound reinforces a shared, communal experience rather than isolating individuals.</p>
+                <p>Sound is treated as part of the architecture. The system is visible enough to communicate intention, but integrated enough to support conversation, pacing, and atmosphere. Good sound reinforces a shared, communal experience rather than isolating individuals.</p>
               </div>
             </div>
 
@@ -417,7 +416,7 @@ export default function Home() {
               <p className="reveal">Downtone is part of a longer, historic lineage of communal sound culture. From Jamaican sound systems to historic neighborhood cafés, underground listening rooms, community record shops, social clubs, and radical gathering spaces, these environments have always provided far more than mere entertainment. They create deep belonging.</p>
               <p className="reveal">Our role is not simply to manage and operate a commercial venue. Our role is to steward a physical room where human beings can consistently gather, listen, learn, and connect.</p>
             </div>
-            <p className="pull reveal">If we succeed, Downtone integrates into the permanent cultural fabric of New York — not because it is exclusive, rare, or extraordinary, but because it becomes profoundly useful, familiar, and loved.</p>
+            <p className="pull reveal">If we succeed, Downtone integrates into the permanent cultural fabric of New York — not because it is exclusive, rare, or extraordinary, but because it becomes useful, familiar, and loved.</p>
           </div>
         </section>
 
@@ -428,8 +427,8 @@ export default function Home() {
             <img src="/brand/Downtone-logo-white.svg" alt="Downtone" className="colophon-mark" />
             <p className="colophon-line">Good sound. Culture. Community.</p>
             <div className="colophon-meta">
-              Sound Liberation Front · 301 Grand Street · Lower East Side, New York<br />
-              Foundation Document · Core Team · Confidential · 2026
+              301 Grand Street · Lower East Side, New York<br />
+              2026
             </div>
           </div>
         </footer>

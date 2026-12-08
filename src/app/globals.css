@@ -235,7 +235,7 @@ body::after {
 }
 
 /* ---- Pull quote ---------------------------------------------------------- */
-.pull {
+.section p.pull {
   margin: 56px 0; max-width: 20ch;
   font-family: var(--font-instrument), Georgia, serif;
   font-style: italic;
