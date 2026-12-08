@@ -332,26 +332,11 @@ export default function Home() {
             <div className="engine food reveal">
               <h3>The Food Program</h3>
               <p className="food-lead">Food is a reason to visit in its own right. Inspired by European café culture, it offers the generosity and substance of a proper café, and encourages people to linger, gather, share, and return.</p>
-              <div className="food-cols">
-                <div>
-                  <span className="et">The Food</span>
-                  <ul>
-                    <li>Approachable, and adaptable to the moment of the day</li>
-                    <li>Warm pastries and breakfast dishes in the morning</li>
-                    <li>Focaccia sandwiches, artisanal pizzas, and shareable small plates into the night</li>
-                    <li>Portions that properly feed people, at a fair price</li>
-                  </ul>
-                </div>
-                <div>
-                  <span className="et">The Kitchen</span>
-                  <ul>
-                    <li>No open flame: no hood, no gas lines, no multi-cook lines</li>
-                    <li>Compact and technology-enabled</li>
-                    <li>A tightly curated menu built on quality ingredients</li>
-                    <li>Consistent execution that never slows service</li>
-                  </ul>
-                </div>
-              </div>
+              <ul>
+                <li><span className="et">The Menu</span><p>Approachable and generous, adapting to the moment of the day: warm pastries and breakfast dishes in the morning, then focaccia sandwiches, artisanal pizzas, and shareable small plates into the night. Portions properly feed people, at a fair price.</p></li>
+                <li><span className="et">The Kitchen</span><p>Governed by a strict "No Open Flame" guardrail: no hood, no gas lines, no multi-cook lines. A compact, technology-enabled kitchen keeps the operation light.</p></li>
+                <li><span className="et">Execution</span><p>A tightly curated menu, quality ingredients, and consistent execution that never slows service.</p></li>
+              </ul>
             </div>
 
             <div className="engine two reveal">

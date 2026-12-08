@@ -361,13 +361,6 @@ table.matrix tbody td:first-child {
 .engine li .et { display: block; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--rd-accent); margin-bottom: 10px; }
 .engine li p { margin: 0; font-size: 17px; line-height: 1.55; max-width: none; }
 .engine p.food-lead { font-size: 19px; line-height: 1.6; color: var(--rd-fg); max-width: 40em; margin: 0 0 32px; }
-.food-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 56px; }
-.food-cols .et { display: block; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--rd-accent); margin-bottom: 14px; }
-.engine .food-cols ul { display: block; list-style: none; margin: 0; padding: 0; }
-.food-cols li { position: relative; padding: 12px 0 12px 22px; border-top: 1px solid var(--rd-line); font-size: 17px; line-height: 1.5; color: var(--rd-fg2); }
-.food-cols li:last-child { border-bottom: 1px solid var(--rd-line); }
-.food-cols li::before { content: ""; position: absolute; left: 0; top: 24px; width: 10px; height: 1px; background: var(--rd-accent); }
-@media (max-width: 860px) { .food-cols { grid-template-columns: 1fr; } }
 @media (max-width: 860px) { .engine ul, .engine.two ul { grid-template-columns: 1fr; gap: 24px; } }
 
 /* ====================================================================== */
