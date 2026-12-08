@@ -341,11 +341,13 @@ export default function Home() {
               </ul>
             </div>
 
-            <div className="engine two reveal">
+            <div className="engine reveal">
               <h3>Floor Service Architecture</h3>
+              <p className="engine-lead">Floor service prioritizes natural generosity over performance or rigid hospitality rules.</p>
               <ul>
-                <li><span className="et">The Emotional Tone</span><p>Prioritizes natural generosity over performance or rigid hospitality rules.</p></li>
+                <li><span className="et">Hosting, Not Servicing</span><p>Guests are hosted, not processed. People should feel comfortable before they feel impressed.</p></li>
                 <li><span className="et">Adaptive Presence</span><p>Service is highly contextual—knowing when to engage warmly to deconstruct a vinyl record, tea origin, or beverage profile, and when to step back entirely to let the physical atmosphere carry the conversation.</p></li>
+                <li><span className="et">Through the Day</span><p>The role shifts with the room: ease and consistency in the morning, generosity in the evening, stewardship of the atmosphere late at night.</p></li>
               </ul>
             </div>
           </div>
