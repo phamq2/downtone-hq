@@ -484,3 +484,26 @@ html.img-minimal .archive-figure { display: none; }
   body::after { display: none; }
   .reveal { opacity: 1 !important; transform: none !important; }
 }
+
+/* ====================================================================== */
+/*  LOGIN                                                                  */
+/* ====================================================================== */
+@media (min-width: 1240px) { body:has(.login) { padding-left: 0; } }
+.login {
+  position: relative; z-index: 2; min-height: 100vh; padding: 32px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 48px;
+}
+.login-mark { height: 28px; width: auto; filter: brightness(0) invert(1); }
+.login-form { display: flex; flex-direction: column; gap: 12px; width: 100%; max-width: 320px; }
+.login-label { font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--rd-fg3); }
+.login-input {
+  background: transparent; border: 0; border-bottom: 1px solid var(--rd-line); border-radius: 0;
+  color: var(--rd-fg); font: inherit; font-size: 20px; padding: 10px 0; outline: none;
+}
+.login-input:focus { border-bottom-color: var(--rd-accent); }
+.login-btn {
+  margin-top: 16px; align-self: flex-start; border: 0; border-radius: 999px; cursor: pointer;
+  background: var(--rd-accent); color: var(--rd-bg); padding: 12px 28px;
+  font: inherit; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
+}
+.login-err { margin: 8px 0 0; font-size: 14px; color: var(--rd-accent); }
