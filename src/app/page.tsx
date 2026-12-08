@@ -45,7 +45,7 @@ export default function Home() {
               alt="A selector holds up a record at a sound system dance while the crowd looks on"
             />
           </div>
-          <figcaption className="af-credit">Photographer and source to be confirmed</figcaption>
+          <figcaption className="af-credit">Photo courtesy of Hassan Pore</figcaption>
         </figure>
 
         {/* 00 · The Bet */}
