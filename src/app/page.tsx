@@ -197,16 +197,15 @@ export default function Home() {
               <h2 className="sec-title">Founding Thesis &amp; Cultural Cause</h2>
             </div>
             <div className="col">
-              <p className="reveal">Downtone exists because many modern hospitality spaces feel transactional, interchangeable, or optimized for novelty rather than repeat behavior. Beautiful spaces can feel emotionally cold. High-concept venues often prioritize aesthetics or exclusivity over comfort, atmosphere, and the feeling of wanting to stay. Something crucial gets lost: <strong>the desire to return.</strong></p>
-              <p className="reveal">We believe people rarely remember every detail of what they consumed, but they always remember how a room felt. Cultural meaning cannot be manufactured—it is earned through consistency, hospitality, and repeat behavior over time.</p>
+              <p className="reveal">Downtone exists because many modern hospitality spaces feel transactional, interchangeable, or optimized for novelty. Beautiful spaces can feel emotionally cold. High-concept venues often prioritize aesthetics or exclusivity over comfort, atmosphere, and the feeling of wanting to stay. Something crucial gets lost: <strong>the desire to return.</strong></p>
+              <p className="reveal">People rarely remember every detail of what they consumed, but they always remember how a room felt. Cultural meaning cannot be manufactured; it is earned over time.</p>
 
               <h3 className="subhead reveal">The Communal Medium</h3>
               <p className="reveal">Sound has historically been a communal medium. For generations, people gathered around radios, dancehalls, sound systems, record stores, clubs, concerts, and living rooms. Listening was fundamentally social—an act of shared presence.</p>
-              <p className="reveal">Today, much of modern listening has become completely individualized, siloed through headphones, isolated algorithms, and personal devices. Downtone does not exist because listening bars are a trend, or because sound systems are aesthetically pleasing. It exists to reclaim and build a contemporary space for communal listening. Communal listening is culturally valuable, humanly necessary, and increasingly rare.</p>
+              <p className="reveal">Today, much of listening has become individualized, siloed through headphones, algorithms, and personal devices. Downtone does not exist because listening bars are a trend, or because sound systems are aesthetically pleasing. It exists to build a contemporary space for communal listening: culturally valuable, humanly necessary, and increasingly rare.</p>
 
               <h3 className="subhead reveal">Institutional Horizon</h3>
-              <p className="reveal">Downtone is not built to maximize short-term attention, manufacture hype, or optimize for transactional volume. We are building a room that steadily becomes more valuable to its community through repeated, everyday use.</p>
-              <p className="reveal">We believe cultural institutions are formed through consistency rather than novelty. Through rituals rather than spectacles. Through stewardship rather than temporary ownership. Accordingly, our success is not measured by an opening weekend spike, superficial press coverage, or social media visibility. Success is measured strictly by whether people still choose to gather, talk, and listen in this room ten years from now.</p>
+              <p className="reveal">We believe cultural institutions are formed through consistency rather than novelty, ritual rather than spectacle, stewardship rather than temporary ownership. Our success is not measured by an opening-weekend spike, press coverage, or social media visibility. It is measured by whether the room steadily becomes more valuable to its community through everyday use.</p>
             </div>
 
             <div className="ambition reveal">
