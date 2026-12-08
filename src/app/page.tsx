@@ -329,16 +329,29 @@ export default function Home() {
               </ul>
             </div>
 
-            <div className="engine reveal">
+            <div className="engine food reveal">
               <h3>The Food Program</h3>
-              <ul>
-                <li><span className="et">Why Food</span><p>Food should be a reason to visit in its own right, not simply an accompaniment to drinks. It encourages people to linger, gather, share, and return.</p></li>
-                <li><span className="et">The Café Tradition</span><p>Drawn from European café culture: approachable, thoughtful, and adaptable to different moments of the day. The ambition is not to become a restaurant, but to offer the generosity and culinary substance of a proper café.</p></li>
-                <li><span className="et">The Kitchen Guardrail</span><p>Governed by a strict "No Open Flame" guardrail. A compact, technology-enabled kitchen delivers a meaningful culinary experience without the infrastructure and operational complexity of a traditional restaurant. There are no gas lines or multi-cook lines.</p></li>
-                <li><span className="et">Through the Day</span><p>From warm pastries and breakfast dishes to focaccia sandwiches, artisanal pizzas, and shareable small plates, the menu evolves naturally from morning through late night.</p></li>
-                <li><span className="et">Curation &amp; Execution</span><p>A tightly curated menu, quality ingredients, thoughtful preparation, and consistent execution. Every dish can be prepared without slowing service.</p></li>
-                <li><span className="et">Sustenance &amp; Value</span><p>Portions that properly feed people, priced so that eating here is an easy decision.</p></li>
-              </ul>
+              <p className="food-lead">Food is a reason to visit in its own right. Inspired by European café culture, it offers the generosity and substance of a proper café, and encourages people to linger, gather, share, and return.</p>
+              <div className="food-cols">
+                <div>
+                  <span className="et">The Food</span>
+                  <ul>
+                    <li>Approachable, and adaptable to the moment of the day</li>
+                    <li>Warm pastries and breakfast dishes in the morning</li>
+                    <li>Focaccia sandwiches, artisanal pizzas, and shareable small plates into the night</li>
+                    <li>Portions that properly feed people, at a fair price</li>
+                  </ul>
+                </div>
+                <div>
+                  <span className="et">The Kitchen</span>
+                  <ul>
+                    <li>No open flame: no hood, no gas lines, no multi-cook lines</li>
+                    <li>Compact and technology-enabled</li>
+                    <li>A tightly curated menu built on quality ingredients</li>
+                    <li>Consistent execution that never slows service</li>
+                  </ul>
+                </div>
+              </div>
             </div>
 
             <div className="engine two reveal">
